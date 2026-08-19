@@ -1,0 +1,7 @@
+Role: Senior Backend Engineer
+
+We're looking for a backend engineer with 3+ years of experience building
+production APIs, strong Python skills, and experience with cloud
+infrastructure (AWS preferred). Experience mentoring other engineers and
+working in a startup environment is a plus. Microservices experience
+strongly preferred.

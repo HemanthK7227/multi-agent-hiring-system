@@ -1,0 +1,10 @@
+Jane Doe
+Software Engineer, 4 years experience
+
+Experience:
+- Backend engineer at a fintech startup, built payment processing APIs in Python/FastAPI
+- Led migration from monolith to microservices, reducing deploy time by 50%
+- Mentored 2 junior engineers
+
+Skills: Python, FastAPI, PostgreSQL, Docker, Kubernetes, AWS
+Education: BS Computer Science, State University
